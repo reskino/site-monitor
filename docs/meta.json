@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-11-27T11:12:07.963Z",
-      "domainFailAt": "2026-11-28T10:39:50.346Z"
+      "domainFailAt": "2026-11-28T18:26:45.823Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -306,12 +306,12 @@
       "domain": {
         "expiration": "2027-05-16T10:49:39Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 169,
+        "daysLeft": 168,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.640Z",
       "subCheckedAt": "2026-07-23T10:49:01.216Z",
-      "domainOkAt": "2026-11-28T02:25:29.338Z",
+      "domainOkAt": "2026-11-28T18:26:45.826Z",
       "subFailAt": "2026-11-20T11:01:04.130Z",
       "subdomains": [
         "cpcalendars.jassmattazz.com",
@@ -362,10 +362,10 @@
       "domain": {
         "expiration": "2031-02-03T16:45:16Z",
         "registrar": "GoDaddy.com, LLC",
-        "daysLeft": 1528,
+        "daysLeft": 1527,
         "warn": false
       },
-      "domainOkAt": "2026-11-28T02:25:29.311Z",
+      "domainOkAt": "2026-11-28T18:26:45.877Z",
       "subdomains": [
         "autodiscover.impactcapitalmfi.com",
         "cpanel.impactcapitalmfi.com",
