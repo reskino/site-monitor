@@ -1,11 +1,5 @@
 [
   {
-    "name": "IT Disposal",
-    "url": "https://itdisposal.lansor.co.uk",
-    "type": "up",
-    "at": "2026-11-10T10:27:44.054Z"
-  },
-  {
     "name": "Ab's Kitchen",
     "url": "https://abskitchen.uhuruforall.com",
     "type": "up",
@@ -3743,5 +3737,12 @@
     "url": "https://skinopro.com",
     "type": "up",
     "at": "2026-11-29T04:00:50.524Z"
+  },
+  {
+    "name": "skinopro.com",
+    "url": "https://skinopro.com",
+    "type": "down",
+    "at": "2026-11-29T12:55:50.984Z",
+    "error": "Too many redirects"
   }
 ]
