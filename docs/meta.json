@@ -59,17 +59,17 @@
       "domain": {
         "expiration": "2027-06-13T19:29:21Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 196,
+        "daysLeft": 195,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.620Z",
       "subCheckedAt": "2026-07-23T10:48:59.707Z",
-      "domainOkAt": "2026-11-29T12:55:50.641Z",
+      "domainOkAt": "2026-11-30T12:14:40.938Z",
       "subFailAt": "2026-11-23T21:45:20.727Z",
       "subdomains": [
         "ainaghventures.com"
       ],
-      "subOkAt": "2026-11-27T11:12:08.123Z",
+      "subOkAt": "2026-11-30T12:14:42.609Z",
       "domainFailAt": "2026-11-30T02:37:53.715Z"
     },
     "aaandsghana.com": {
@@ -82,7 +82,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.638Z",
       "subCheckedAt": "2026-07-23T10:49:00.712Z",
       "domainOkAt": "2026-11-30T02:37:53.940Z",
-      "subFailAt": "2026-11-27T02:31:09.079Z",
+      "subFailAt": "2026-11-30T12:14:41.001Z",
       "subdomains": [
         "aaandsghana.com",
         "cpanel.aaandsghana.com",
@@ -138,8 +138,8 @@
       "subdomains": [
         "airliv8hernetwork.com"
       ],
-      "subOkAt": "2026-11-27T11:12:07.963Z",
-      "domainFailAt": "2026-11-30T02:37:53.889Z"
+      "subOkAt": "2026-11-30T12:14:44.636Z",
+      "domainFailAt": "2026-11-30T12:14:40.931Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -164,7 +164,7 @@
         "www.effectivelifeministry.org",
         "www.ngo.effectivelifeministry.org"
       ],
-      "subOkAt": "2026-11-27T11:12:15.599Z",
+      "subOkAt": "2026-11-30T12:14:41.353Z",
       "domainFailAt": "2026-11-19T07:12:09.042Z"
     },
     "gmwghana.com": {
@@ -264,7 +264,7 @@
         "amorefoundation.org.uk",
         "www.amorefoundation.org.uk"
       ],
-      "subOkAt": "2026-11-27T11:12:12.237Z",
+      "subOkAt": "2026-11-30T12:14:44.077Z",
       "domainFailAt": "2026-11-20T19:16:57.804Z"
     },
     "uhuruforall.com": {
@@ -299,7 +299,7 @@
         "www.test.uhuruforall.com",
         "www.uhuruforall.com"
       ],
-      "subOkAt": "2026-11-27T02:30:49.661Z",
+      "subOkAt": "2026-11-30T12:14:44.206Z",
       "domainFailAt": "2026-11-19T19:15:23.713Z"
     },
     "jassmattazz.com": {
@@ -328,7 +328,7 @@
         "www.otef.jassmattazz.com",
         "www.uhuru.jassmattazz.com"
       ],
-      "subOkAt": "2026-11-27T02:30:46.957Z",
+      "subOkAt": "2026-11-30T12:15:11.892Z",
       "domainFailAt": "2026-11-25T00:46:52.754Z"
     },
     "lansor.co.uk": {
@@ -390,7 +390,7 @@
         "daysLeft": 289,
         "warn": false
       },
-      "domainOkAt": "2026-11-29T12:55:50.277Z",
+      "domainOkAt": "2026-11-30T12:14:40.953Z",
       "subdomains": [
         "maple.mapleleafhlogistics.com",
         "mapleleafhlogistics.com",
