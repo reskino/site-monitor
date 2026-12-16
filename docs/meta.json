@@ -53,7 +53,7 @@
         "www.try.skinopro.com"
       ],
       "subOkAt": "2026-12-13T15:53:13.496Z",
-      "domainFailAt": "2026-12-13T15:53:11.359Z"
+      "domainFailAt": "2026-12-16T09:10:26.380Z"
     },
     "ainaghventures.com": {
       "domain": {
@@ -70,7 +70,7 @@
         "ainaghventures.com"
       ],
       "subOkAt": "2026-12-13T15:53:14.498Z",
-      "domainFailAt": "2026-12-13T15:53:11.360Z"
+      "domainFailAt": "2026-12-16T09:10:26.380Z"
     },
     "aaandsghana.com": {
       "domain": {
@@ -93,8 +93,8 @@
         "webmail.aaandsghana.com",
         "www.aaandsghana.com"
       ],
-      "subOkAt": "2026-12-12T10:17:53.144Z",
-      "domainFailAt": "2026-12-13T15:53:11.361Z"
+      "subOkAt": "2026-12-16T09:10:56.714Z",
+      "domainFailAt": "2026-12-16T09:10:26.382Z"
     },
     "amzendock.com": {
       "domain": {
@@ -121,8 +121,8 @@
         "www.new.amzendock.com",
         "www.uhuru.amzendock.com"
       ],
-      "subOkAt": "2026-12-12T10:17:38.372Z",
-      "domainFailAt": "2026-12-13T15:53:11.362Z"
+      "subOkAt": "2026-12-16T09:10:55.187Z",
+      "domainFailAt": "2026-12-16T09:10:26.383Z"
     },
     "airliv8hernetwork.com": {
       "domain": {
@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-14T05:57:37.443Z",
-      "domainFailAt": "2026-12-15T19:27:38.841Z"
+      "domainFailAt": "2026-12-16T09:10:26.384Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -165,7 +165,7 @@
         "www.ngo.effectivelifeministry.org"
       ],
       "subOkAt": "2026-12-13T15:53:13.720Z",
-      "domainFailAt": "2026-12-13T15:53:11.362Z"
+      "domainFailAt": "2026-12-16T09:10:26.384Z"
     },
     "gmwghana.com": {
       "domain": {
@@ -188,8 +188,8 @@
         "webmail.gmwghana.com",
         "www.gmwghana.com"
       ],
-      "subOkAt": "2026-12-12T10:17:35.495Z",
-      "domainFailAt": "2026-12-13T15:53:11.363Z"
+      "subOkAt": "2026-12-16T09:10:54.885Z",
+      "domainFailAt": "2026-12-16T09:10:26.384Z"
     },
     "opportunitytoexcel.com": {
       "domain": {
@@ -226,19 +226,19 @@
         "www.vc.opportunitytoexcel.com",
         "www.verify.opportunitytoexcel.com"
       ],
-      "subOkAt": "2026-12-12T10:17:34.730Z",
-      "domainFailAt": "2026-12-13T15:53:11.367Z"
+      "subOkAt": "2026-12-16T09:10:54.330Z",
+      "domainFailAt": "2026-12-16T09:10:26.385Z"
     },
     "nestechnology.com": {
       "domain": {
         "expiration": "2027-07-07T22:20:27Z",
         "registrar": "HOSTINGER operations, UAB",
-        "daysLeft": 204,
+        "daysLeft": 203,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.636Z",
       "subCheckedAt": "2026-07-23T10:49:00.209Z",
-      "domainOkAt": "2026-12-15T19:27:38.932Z",
+      "domainOkAt": "2026-12-16T09:10:11.760Z",
       "subFailAt": "2026-12-10T10:02:56.068Z",
       "subdomains": [
         "edu.nestechnology.com",
@@ -253,12 +253,12 @@
       "domain": {
         "expiration": "2027-02-17T22:02:57Z",
         "registrar": "Realtime Register BV t/a Axidomains",
-        "daysLeft": 64,
+        "daysLeft": 63,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:47.208Z",
       "subCheckedAt": "2026-07-23T10:48:47.597Z",
-      "domainOkAt": "2026-12-15T19:27:39.389Z",
+      "domainOkAt": "2026-12-16T09:10:12.229Z",
       "subFailAt": "2026-12-13T02:02:58.025Z",
       "subdomains": [
         "amorefoundation.org.uk",
@@ -271,12 +271,12 @@
       "domain": {
         "expiration": "2027-02-07T02:00:22Z",
         "registrar": "Domain.com - Network Solutions, LLC",
-        "daysLeft": 53,
+        "daysLeft": 52,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:47.021Z",
       "subCheckedAt": "2026-07-23T10:48:47.547Z",
-      "domainOkAt": "2026-12-15T19:27:39.225Z",
+      "domainOkAt": "2026-12-16T09:10:11.759Z",
       "subFailAt": "2026-12-13T02:02:58.025Z",
       "subdomains": [
         "abskitchen.uhuruforall.com",
@@ -311,7 +311,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:46.640Z",
       "subCheckedAt": "2026-07-23T10:49:01.216Z",
-      "domainOkAt": "2026-12-15T19:27:39.059Z",
+      "domainOkAt": "2026-12-16T09:10:11.807Z",
       "subFailAt": "2026-12-13T02:02:58.026Z",
       "subdomains": [
         "cpcalendars.jassmattazz.com",
@@ -355,8 +355,8 @@
         "www.itdisposal.lansor.co.uk",
         "www.lansor.co.uk"
       ],
-      "subOkAt": "2026-12-12T10:17:36.458Z",
-      "domainFailAt": "2026-12-13T15:53:11.370Z"
+      "subOkAt": "2026-12-16T09:10:54.185Z",
+      "domainFailAt": "2026-12-16T09:10:26.386Z"
     },
     "impactcapitalmfi.com": {
       "domain": {
@@ -365,7 +365,7 @@
         "daysLeft": 1510,
         "warn": false
       },
-      "domainOkAt": "2026-12-15T19:27:38.997Z",
+      "domainOkAt": "2026-12-16T09:10:11.810Z",
       "subdomains": [
         "autodiscover.impactcapitalmfi.com",
         "cpanel.impactcapitalmfi.com",
@@ -380,7 +380,7 @@
         "www.test.impactcapitalmfi.com"
       ],
       "subOkAt": "2026-12-12T10:17:35.681Z",
-      "subFailAt": "2026-12-15T19:28:23.998Z",
+      "subFailAt": "2026-12-16T09:10:12.160Z",
       "domainFailAt": "2026-12-13T15:53:11.370Z"
     },
     "mapleleafhlogistics.com": {
@@ -390,13 +390,13 @@
         "daysLeft": 273,
         "warn": false
       },
-      "domainOkAt": "2026-12-15T19:27:39.071Z",
+      "domainOkAt": "2026-12-16T09:10:11.816Z",
       "subdomains": [
         "maple.mapleleafhlogistics.com",
         "www.maple.mapleleafhlogistics.com"
       ],
       "subOkAt": "2026-12-12T10:17:37.086Z",
-      "subFailAt": "2026-12-15T19:28:24.072Z",
+      "subFailAt": "2026-12-16T09:10:12.147Z",
       "domainFailAt": "2026-12-13T15:53:11.370Z"
     }
   }
