@@ -10,7 +10,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.632Z",
       "subCheckedAt": "2026-07-23T10:48:59.216Z",
       "domainOkAt": "2026-12-17T14:29:17.238Z",
-      "subFailAt": "2026-12-17T19:15:58.263Z",
+      "subFailAt": "2026-12-17T22:55:06.384Z",
       "subdomains": [
         "aaands.skinopro.com",
         "autoconfig.skinopro.com",
@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-17T19:15:56.972Z",
-      "domainFailAt": "2026-12-17T19:15:51.672Z"
+      "domainFailAt": "2026-12-17T22:55:05.678Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -277,7 +277,7 @@
       "domainCheckedAt": "2026-07-23T10:48:47.021Z",
       "subCheckedAt": "2026-07-23T10:48:47.547Z",
       "domainOkAt": "2026-12-17T14:29:17.236Z",
-      "subFailAt": "2026-12-17T19:15:58.206Z",
+      "subFailAt": "2026-12-17T22:55:05.887Z",
       "subdomains": [
         "abskitchen.uhuruforall.com",
         "abtest.uhuruforall.com",
