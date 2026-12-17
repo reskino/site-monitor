@@ -10,7 +10,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.632Z",
       "subCheckedAt": "2026-07-23T10:48:59.216Z",
       "domainOkAt": "2026-12-17T14:29:17.238Z",
-      "subFailAt": "2026-12-17T14:29:18.691Z",
+      "subFailAt": "2026-12-17T19:15:58.263Z",
       "subdomains": [
         "aaands.skinopro.com",
         "autoconfig.skinopro.com",
@@ -69,7 +69,7 @@
       "subdomains": [
         "ainaghventures.com"
       ],
-      "subOkAt": "2026-12-13T15:53:14.498Z",
+      "subOkAt": "2026-12-17T19:15:53.261Z",
       "domainFailAt": "2026-12-16T19:29:15.733Z"
     },
     "aaandsghana.com": {
@@ -138,8 +138,8 @@
       "subdomains": [
         "airliv8hernetwork.com"
       ],
-      "subOkAt": "2026-12-14T05:57:37.443Z",
-      "domainFailAt": "2026-12-17T14:29:17.065Z"
+      "subOkAt": "2026-12-17T19:15:56.972Z",
+      "domainFailAt": "2026-12-17T19:15:51.672Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -164,7 +164,7 @@
         "www.effectivelifeministry.org",
         "www.ngo.effectivelifeministry.org"
       ],
-      "subOkAt": "2026-12-13T15:53:13.720Z",
+      "subOkAt": "2026-12-17T19:16:22.973Z",
       "domainFailAt": "2026-12-16T19:29:15.737Z"
     },
     "gmwghana.com": {
@@ -246,7 +246,7 @@
         "www.edu.nestechnology.com",
         "www.nestechnology.com"
       ],
-      "subOkAt": "2026-12-14T05:58:05.655Z",
+      "subOkAt": "2026-12-17T19:15:53.656Z",
       "domainFailAt": "2026-12-13T15:53:11.367Z"
     },
     "amorefoundation.org.uk": {
@@ -277,7 +277,7 @@
       "domainCheckedAt": "2026-07-23T10:48:47.021Z",
       "subCheckedAt": "2026-07-23T10:48:47.547Z",
       "domainOkAt": "2026-12-17T14:29:17.236Z",
-      "subFailAt": "2026-12-17T14:29:17.690Z",
+      "subFailAt": "2026-12-17T19:15:58.206Z",
       "subdomains": [
         "abskitchen.uhuruforall.com",
         "abtest.uhuruforall.com",
@@ -328,7 +328,7 @@
         "www.otef.jassmattazz.com",
         "www.uhuru.jassmattazz.com"
       ],
-      "subOkAt": "2026-12-13T15:53:15.865Z",
+      "subOkAt": "2026-12-17T19:15:52.149Z",
       "domainFailAt": "2026-12-13T15:53:11.369Z"
     },
     "lansor.co.uk": {
@@ -395,7 +395,7 @@
         "maple.mapleleafhlogistics.com",
         "www.maple.mapleleafhlogistics.com"
       ],
-      "subOkAt": "2026-12-12T10:17:37.086Z",
+      "subOkAt": "2026-12-17T19:15:53.747Z",
       "subFailAt": "2026-12-17T14:29:18.191Z",
       "domainFailAt": "2026-12-13T15:53:11.370Z"
     }
