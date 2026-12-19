@@ -82,7 +82,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.638Z",
       "subCheckedAt": "2026-07-23T10:49:00.712Z",
       "domainOkAt": "2026-12-19T14:31:11.367Z",
-      "subFailAt": "2026-12-19T14:31:29.136Z",
+      "subFailAt": "2026-12-19T18:49:46.399Z",
       "subdomains": [
         "aaandsghana.com",
         "cpanel.aaandsghana.com",
@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-17T19:15:56.972Z",
-      "domainFailAt": "2026-12-19T14:31:12.619Z"
+      "domainFailAt": "2026-12-19T18:49:46.418Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -201,7 +201,7 @@
       "domainCheckedAt": "2026-07-23T10:48:47.027Z",
       "subCheckedAt": "2026-07-23T10:48:47.541Z",
       "domainOkAt": "2026-12-19T14:31:12.630Z",
-      "subFailAt": "2026-12-19T14:31:13.098Z",
+      "subFailAt": "2026-12-19T18:49:46.902Z",
       "subdomains": [
         "cpanel.opportunitytoexcel.com",
         "cpcalendars.opportunitytoexcel.com",
