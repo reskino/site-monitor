@@ -4,12 +4,12 @@
       "domain": {
         "expiration": "2027-02-13T08:16:33Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 55,
+        "daysLeft": 54,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.632Z",
       "subCheckedAt": "2026-07-23T10:48:59.216Z",
-      "domainOkAt": "2026-12-20T05:20:16.760Z",
+      "domainOkAt": "2026-12-20T20:00:14.562Z",
       "subFailAt": "2026-12-18T02:00:43.962Z",
       "subdomains": [
         "aaands.skinopro.com",
@@ -59,29 +59,29 @@
       "domain": {
         "expiration": "2027-06-13T19:29:21Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 175,
+        "daysLeft": 174,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.620Z",
       "subCheckedAt": "2026-07-23T10:48:59.707Z",
-      "domainOkAt": "2026-12-20T05:20:17.057Z",
+      "domainOkAt": "2026-12-20T20:00:14.394Z",
       "subFailAt": "2026-12-17T14:29:18.198Z",
       "subdomains": [
         "ainaghventures.com"
       ],
-      "subOkAt": "2026-12-17T19:15:53.261Z",
+      "subOkAt": "2026-12-20T20:00:36.801Z",
       "domainFailAt": "2026-12-16T19:29:15.733Z"
     },
     "aaandsghana.com": {
       "domain": {
         "expiration": "2027-06-14T19:54:58Z",
         "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
-        "daysLeft": 176,
+        "daysLeft": 175,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.638Z",
       "subCheckedAt": "2026-07-23T10:49:00.712Z",
-      "domainOkAt": "2026-12-20T05:20:17.034Z",
+      "domainOkAt": "2026-12-20T20:00:14.651Z",
       "subFailAt": "2026-12-19T18:49:46.399Z",
       "subdomains": [
         "aaandsghana.com",
@@ -100,12 +100,12 @@
       "domain": {
         "expiration": "2027-05-06T13:21:53Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 137,
+        "daysLeft": 136,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.634Z",
       "subCheckedAt": "2026-07-23T10:48:59.715Z",
-      "domainOkAt": "2026-12-20T05:20:16.818Z",
+      "domainOkAt": "2026-12-20T20:00:14.685Z",
       "subFailAt": "2026-12-15T19:28:23.901Z",
       "subdomains": [
         "amzendock.com",
@@ -138,19 +138,19 @@
       "subdomains": [
         "airliv8hernetwork.com"
       ],
-      "subOkAt": "2026-12-17T19:15:56.972Z",
-      "domainFailAt": "2026-12-20T16:04:16.556Z"
+      "subOkAt": "2026-12-20T20:00:32.528Z",
+      "domainFailAt": "2026-12-20T20:00:14.561Z"
     },
     "effectivelifeministry.org": {
       "domain": {
         "expiration": "2027-01-04T18:52:15.006Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 15,
+        "daysLeft": 14,
         "warn": true
       },
       "domainCheckedAt": "2026-07-23T10:48:46.795Z",
       "subCheckedAt": "2026-07-23T10:48:47.309Z",
-      "domainOkAt": "2026-12-20T05:20:17.209Z",
+      "domainOkAt": "2026-12-20T20:00:14.709Z",
       "subFailAt": "2026-12-17T14:29:19.692Z",
       "subdomains": [
         "cpanel.effectivelifeministry.org",
@@ -164,19 +164,19 @@
         "www.effectivelifeministry.org",
         "www.ngo.effectivelifeministry.org"
       ],
-      "subOkAt": "2026-12-17T19:16:22.973Z",
+      "subOkAt": "2026-12-20T20:00:36.979Z",
       "domainFailAt": "2026-12-16T19:29:15.737Z"
     },
     "gmwghana.com": {
       "domain": {
         "expiration": "2027-09-06T13:30:20Z",
         "registrar": "Porkbun LLC",
-        "daysLeft": 260,
+        "daysLeft": 259,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.643Z",
       "subCheckedAt": "2026-07-23T10:49:01.709Z",
-      "domainOkAt": "2026-12-20T05:20:16.853Z",
+      "domainOkAt": "2026-12-20T20:00:14.563Z",
       "subFailAt": "2026-12-15T19:28:23.985Z",
       "subdomains": [
         "cpanel.gmwghana.com",
@@ -195,12 +195,12 @@
       "domain": {
         "expiration": "2027-02-08T12:25:33Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 50,
+        "daysLeft": 49,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:47.027Z",
       "subCheckedAt": "2026-07-23T10:48:47.541Z",
-      "domainOkAt": "2026-12-20T05:20:17.042Z",
+      "domainOkAt": "2026-12-20T20:00:14.412Z",
       "subFailAt": "2026-12-19T18:49:46.902Z",
       "subdomains": [
         "cpanel.opportunitytoexcel.com",
@@ -238,7 +238,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:46.636Z",
       "subCheckedAt": "2026-07-23T10:49:00.209Z",
-      "domainOkAt": "2026-12-20T05:20:16.775Z",
+      "domainOkAt": "2026-12-20T20:00:14.282Z",
       "subFailAt": "2026-12-17T14:29:18.693Z",
       "subdomains": [
         "edu.nestechnology.com",
@@ -246,7 +246,7 @@
         "www.edu.nestechnology.com",
         "www.nestechnology.com"
       ],
-      "subOkAt": "2026-12-17T19:15:53.656Z",
+      "subOkAt": "2026-12-20T20:00:32.567Z",
       "domainFailAt": "2026-12-13T15:53:11.367Z"
     },
     "amorefoundation.org.uk": {
@@ -258,7 +258,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:47.208Z",
       "subCheckedAt": "2026-07-23T10:48:47.597Z",
-      "domainOkAt": "2026-12-20T05:20:17.474Z",
+      "domainOkAt": "2026-12-20T20:00:15.202Z",
       "subFailAt": "2026-12-13T02:02:58.025Z",
       "subdomains": [
         "amorefoundation.org.uk",
@@ -276,7 +276,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:47.021Z",
       "subCheckedAt": "2026-07-23T10:48:47.547Z",
-      "domainOkAt": "2026-12-20T05:20:16.820Z",
+      "domainOkAt": "2026-12-20T20:00:14.299Z",
       "subFailAt": "2026-12-18T02:00:44.520Z",
       "subdomains": [
         "abskitchen.uhuruforall.com",
@@ -306,12 +306,12 @@
       "domain": {
         "expiration": "2027-05-16T10:49:39Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 147,
+        "daysLeft": 146,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.640Z",
       "subCheckedAt": "2026-07-23T10:49:01.216Z",
-      "domainOkAt": "2026-12-20T05:20:16.785Z",
+      "domainOkAt": "2026-12-20T20:00:14.303Z",
       "subFailAt": "2026-12-17T14:29:17.695Z",
       "subdomains": [
         "cpcalendars.jassmattazz.com",
@@ -328,7 +328,7 @@
         "www.otef.jassmattazz.com",
         "www.uhuru.jassmattazz.com"
       ],
-      "subOkAt": "2026-12-17T19:15:52.149Z",
+      "subOkAt": "2026-12-20T20:00:34.284Z",
       "domainFailAt": "2026-12-13T15:53:11.369Z"
     },
     "lansor.co.uk": {
@@ -340,7 +340,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:47.222Z",
       "subCheckedAt": "2026-07-23T10:49:00.217Z",
-      "domainOkAt": "2026-12-20T05:20:17.453Z",
+      "domainOkAt": "2026-12-20T20:00:15.168Z",
       "subFailAt": "2026-12-15T19:28:24.413Z",
       "subdomains": [
         "autodiscover.lansor.co.uk",
@@ -362,10 +362,10 @@
       "domain": {
         "expiration": "2031-02-03T16:45:16Z",
         "registrar": "GoDaddy.com, LLC",
-        "daysLeft": 1506,
+        "daysLeft": 1505,
         "warn": false
       },
-      "domainOkAt": "2026-12-20T05:20:17.060Z",
+      "domainOkAt": "2026-12-20T20:00:14.396Z",
       "subdomains": [
         "autodiscover.impactcapitalmfi.com",
         "cpanel.impactcapitalmfi.com",
@@ -387,15 +387,16 @@
       "domain": {
         "expiration": "2027-09-15T12:44:58Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 269,
+        "daysLeft": 268,
         "warn": false
       },
-      "domainOkAt": "2026-12-20T05:20:16.748Z",
+      "domainOkAt": "2026-12-20T20:00:14.650Z",
       "subdomains": [
         "maple.mapleleafhlogistics.com",
+        "mapleleafhlogistics.com",
         "www.maple.mapleleafhlogistics.com"
       ],
-      "subOkAt": "2026-12-17T19:15:53.747Z",
+      "subOkAt": "2026-12-20T20:00:34.076Z",
       "subFailAt": "2026-12-17T14:29:18.191Z",
       "domainFailAt": "2026-12-13T15:53:11.370Z"
     }
