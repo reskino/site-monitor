@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:39:45.950Z",
+  "generatedAt": "2026-12-23T07:53:04.931Z",
   "dashboardUrl": "https://reskino.github.io/site-monitor/",
   "results": [
     {
@@ -8,7 +8,7 @@
       "host": "skinopro.com",
       "up": true,
       "status": 200,
-      "ms": 273,
+      "ms": 449,
       "slow": false,
       "error": null,
       "finalUrl": "https://skinopro.com",
@@ -20,11 +20,11 @@
       "ssl": {
         "issuer": "Google Trust Services",
         "validTo": "2027-02-15T06:40:13.000Z",
-        "daysLeft": 54,
+        "daysLeft": 53,
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:33.473Z",
+      "checkedAt": "2026-12-23T07:52:55.707Z",
       "domain": {
         "expiration": "2027-02-13T08:16:33Z",
         "registrar": "Global Domain Group LLC",
@@ -80,7 +80,7 @@
       "host": "ainaghventures.com",
       "up": true,
       "status": 200,
-      "ms": 1655,
+      "ms": 547,
       "slow": false,
       "error": null,
       "finalUrl": "https://ainaghventures.com",
@@ -96,11 +96,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:33.960Z",
+      "checkedAt": "2026-12-23T07:52:56.091Z",
       "domain": {
         "expiration": "2027-06-13T19:29:21Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 173,
+        "daysLeft": 172,
         "warn": false
       },
       "registrableDomain": "ainaghventures.com",
@@ -114,7 +114,7 @@
       "host": "aaandsghana.com",
       "up": true,
       "status": 200,
-      "ms": 1416,
+      "ms": 692,
       "slow": false,
       "error": null,
       "finalUrl": "https://aaandsghana.com",
@@ -130,11 +130,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:33.904Z",
+      "checkedAt": "2026-12-23T07:52:56.425Z",
       "domain": {
         "expiration": "2027-06-14T19:54:58Z",
         "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
-        "daysLeft": 174,
+        "daysLeft": 173,
         "warn": false
       },
       "registrableDomain": "aaandsghana.com",
@@ -155,7 +155,7 @@
       "host": "amzendock.com",
       "up": true,
       "status": 200,
-      "ms": 898,
+      "ms": 849,
       "slow": false,
       "error": null,
       "finalUrl": "https://amzendock.com",
@@ -171,7 +171,7 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:33.820Z",
+      "checkedAt": "2026-12-23T07:52:56.430Z",
       "domain": {
         "expiration": "2027-05-06T13:21:53Z",
         "registrar": "Global Domain Group LLC",
@@ -200,7 +200,7 @@
       "host": "airliv8hernetwork.com",
       "up": false,
       "status": 0,
-      "ms": 56,
+      "ms": 74,
       "slow": false,
       "error": "Domain not found (DNS)",
       "finalUrl": "https://airliv8hernetwork.com",
@@ -212,7 +212,7 @@
       "ssl": {
         "error": "ENOTFOUND"
       },
-      "checkedAt": "2026-12-23T01:38:37.819Z",
+      "checkedAt": "2026-12-23T07:53:01.115Z",
       "domain": {
         "expiration": "2026-06-20T11:34:59Z",
         "registrar": "Global Domain Group LLC",
@@ -230,7 +230,7 @@
       "host": "effectivelifeministry.org",
       "up": true,
       "status": 200,
-      "ms": 2330,
+      "ms": 1032,
       "slow": false,
       "error": null,
       "finalUrl": "https://effectivelifeministry.org",
@@ -246,11 +246,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:34.396Z",
+      "checkedAt": "2026-12-23T07:52:56.945Z",
       "domain": {
         "expiration": "2027-01-04T18:52:15.006Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 13,
+        "daysLeft": 12,
         "warn": true
       },
       "registrableDomain": "effectivelifeministry.org",
@@ -273,7 +273,7 @@
       "host": "gmwghana.com",
       "up": false,
       "status": 0,
-      "ms": 37,
+      "ms": 59,
       "slow": false,
       "error": "Domain not found (DNS)",
       "finalUrl": "https://gmwghana.com",
@@ -285,7 +285,7 @@
       "ssl": {
         "error": "ENOTFOUND"
       },
-      "checkedAt": "2026-12-23T01:38:38.216Z",
+      "checkedAt": "2026-12-23T07:53:01.390Z",
       "domain": {
         "expiration": "2027-09-06T13:30:20Z",
         "registrar": "Porkbun LLC",
@@ -310,7 +310,7 @@
       "host": "opportunitytoexcel.com",
       "up": true,
       "status": 200,
-      "ms": 1140,
+      "ms": 1345,
       "slow": false,
       "error": null,
       "finalUrl": "https://opportunitytoexcel.com",
@@ -326,7 +326,7 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:33.813Z",
+      "checkedAt": "2026-12-23T07:52:57.227Z",
       "domain": {
         "expiration": "2027-02-08T12:25:33Z",
         "registrar": "Global Domain Group LLC",
@@ -365,7 +365,7 @@
       "host": "nestechnology.com",
       "up": false,
       "status": 0,
-      "ms": 128,
+      "ms": 347,
       "slow": false,
       "error": "Redirects to edu.nestechnology.com which fails: Domain not found (DNS)",
       "finalUrl": "https://edu.nestechnology.com/",
@@ -387,11 +387,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:39.874Z",
+      "checkedAt": "2026-12-23T07:53:03.919Z",
       "domain": {
         "expiration": "2027-07-07T22:20:27Z",
         "registrar": "HOSTINGER operations, UAB",
-        "daysLeft": 197,
+        "daysLeft": 196,
         "warn": false
       },
       "registrableDomain": "nestechnology.com",
@@ -408,7 +408,7 @@
       "host": "amorefoundation.org.uk",
       "up": true,
       "status": 200,
-      "ms": 1874,
+      "ms": 1453,
       "slow": false,
       "error": null,
       "finalUrl": "https://amorefoundation.org.uk",
@@ -424,11 +424,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:34.066Z",
+      "checkedAt": "2026-12-23T07:52:57.226Z",
       "domain": {
         "expiration": "2027-02-17T22:02:57Z",
         "registrar": "Realtime Register BV t/a Axidomains",
-        "daysLeft": 57,
+        "daysLeft": 56,
         "warn": false
       },
       "registrableDomain": "amorefoundation.org.uk",
@@ -443,7 +443,7 @@
       "host": "uhuruforall.com",
       "up": true,
       "status": 200,
-      "ms": 2805,
+      "ms": 1717,
       "slow": false,
       "error": null,
       "finalUrl": "https://uhuruforall.com",
@@ -459,11 +459,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:34.599Z",
+      "checkedAt": "2026-12-23T07:52:57.562Z",
       "domain": {
         "expiration": "2027-02-07T02:00:22Z",
         "registrar": "Domain.com - Network Solutions, LLC",
-        "daysLeft": 46,
+        "daysLeft": 45,
         "warn": false
       },
       "registrableDomain": "uhuruforall.com",
@@ -495,7 +495,7 @@
       "host": "jassmattazz.com",
       "up": true,
       "status": 200,
-      "ms": 2811,
+      "ms": 2955,
       "slow": false,
       "error": null,
       "finalUrl": "https://jassmattazz.com",
@@ -511,7 +511,7 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:34.690Z",
+      "checkedAt": "2026-12-23T07:52:58.062Z",
       "domain": {
         "expiration": "2027-05-16T10:49:39Z",
         "registrar": "Global Domain Group LLC",
@@ -541,7 +541,7 @@
       "host": "lansor.co.uk",
       "up": true,
       "status": 200,
-      "ms": 1790,
+      "ms": 2044,
       "slow": false,
       "error": null,
       "finalUrl": "https://lansor.co.uk",
@@ -557,11 +557,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:34.009Z",
+      "checkedAt": "2026-12-23T07:52:57.779Z",
       "domain": {
         "expiration": "2027-01-16T20:41:15Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 25,
+        "daysLeft": 24,
         "warn": true
       },
       "registrableDomain": "lansor.co.uk",
@@ -585,7 +585,7 @@
       "host": "impactcapitalmfi.com",
       "up": true,
       "status": 200,
-      "ms": 5872,
+      "ms": 4446,
       "slow": false,
       "error": null,
       "finalUrl": "https://impactcapitalmfi.com",
@@ -597,15 +597,15 @@
       "ssl": {
         "issuer": "Let's Encrypt",
         "validTo": "2027-02-17T02:49:34.000Z",
-        "daysLeft": 56,
+        "daysLeft": 55,
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:40.098Z",
+      "checkedAt": "2026-12-23T07:53:00.836Z",
       "domain": {
         "expiration": "2031-02-03T16:45:16Z",
         "registrar": "GoDaddy.com, LLC",
-        "daysLeft": 1504,
+        "daysLeft": 1503,
         "warn": false
       },
       "registrableDomain": "impactcapitalmfi.com",
@@ -629,8 +629,8 @@
       "host": "itdisposal.lansor.co.uk",
       "up": true,
       "status": 200,
-      "ms": 39442,
-      "slow": true,
+      "ms": 2502,
+      "slow": false,
       "error": null,
       "finalUrl": "https://itdisposal.lansor.co.uk",
       "redirects": [],
@@ -645,11 +645,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:39:11.274Z",
+      "checkedAt": "2026-12-23T07:52:58.048Z",
       "domain": {
         "expiration": "2027-01-16T20:41:15Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 25,
+        "daysLeft": 24,
         "warn": true
       },
       "registrableDomain": "lansor.co.uk",
@@ -673,7 +673,7 @@
       "host": "abskitchen.uhuruforall.com",
       "up": true,
       "status": 200,
-      "ms": 4268,
+      "ms": 3647,
       "slow": false,
       "error": null,
       "finalUrl": "https://abskitchen.uhuruforall.com",
@@ -689,11 +689,11 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:35.965Z",
+      "checkedAt": "2026-12-23T07:52:58.458Z",
       "domain": {
         "expiration": "2027-02-07T02:00:22Z",
         "registrar": "Domain.com - Network Solutions, LLC",
-        "daysLeft": 46,
+        "daysLeft": 45,
         "warn": false
       },
       "registrableDomain": "uhuruforall.com",
@@ -725,7 +725,7 @@
       "host": "mapleleafhlogistics.com",
       "up": true,
       "status": 200,
-      "ms": 2249,
+      "ms": 3074,
       "slow": false,
       "error": null,
       "finalUrl": "https://mapleleafhlogistics.com/",
@@ -741,7 +741,7 @@
         "valid": true,
         "warn": false
       },
-      "checkedAt": "2026-12-23T01:38:34.310Z",
+      "checkedAt": "2026-12-23T07:52:58.319Z",
       "domain": {
         "expiration": "2027-09-15T12:44:58Z",
         "registrar": "Global Domain Group LLC",
