@@ -100,12 +100,12 @@
       "domain": {
         "expiration": "2027-05-06T13:21:53Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 134,
+        "daysLeft": 133,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.634Z",
       "subCheckedAt": "2026-07-23T10:48:59.715Z",
-      "domainOkAt": "2026-12-22T21:24:06.435Z",
+      "domainOkAt": "2026-12-23T15:38:56.833Z",
       "subFailAt": "2026-12-22T21:24:07.567Z",
       "subdomains": [
         "amzendock.com",
@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-20T20:00:32.528Z",
-      "domainFailAt": "2026-12-23T07:53:04.244Z"
+      "domainFailAt": "2026-12-23T15:38:56.835Z"
     },
     "effectivelifeministry.org": {
       "domain": {
