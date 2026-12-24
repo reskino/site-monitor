@@ -4,12 +4,12 @@
       "domain": {
         "expiration": "2027-02-13T08:16:33Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 51,
+        "daysLeft": 50,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.632Z",
       "subCheckedAt": "2026-07-23T10:48:59.216Z",
-      "domainOkAt": "2026-12-23T20:55:17.178Z",
+      "domainOkAt": "2026-12-24T15:07:09.870Z",
       "subFailAt": "2026-12-21T19:29:45.103Z",
       "subdomains": [
         "aaands.skinopro.com",
@@ -64,7 +64,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:46.620Z",
       "subCheckedAt": "2026-07-23T10:48:59.707Z",
-      "domainOkAt": "2026-12-23T20:55:15.059Z",
+      "domainOkAt": "2026-12-24T15:07:10.040Z",
       "subFailAt": "2026-12-23T20:56:00.060Z",
       "subdomains": [
         "ainaghventures.com"
@@ -81,7 +81,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:46.638Z",
       "subCheckedAt": "2026-07-23T10:49:00.712Z",
-      "domainOkAt": "2026-12-23T20:55:16.519Z",
+      "domainOkAt": "2026-12-24T15:07:09.841Z",
       "subFailAt": "2026-12-19T18:49:46.399Z",
       "subdomains": [
         "aaandsghana.com",
@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-24T01:16:52.479Z",
-      "domainFailAt": "2026-12-24T07:31:14.485Z"
+      "domainFailAt": "2026-12-24T15:07:09.877Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -150,7 +150,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:46.795Z",
       "subCheckedAt": "2026-07-23T10:48:47.309Z",
-      "domainOkAt": "2026-12-23T20:55:15.659Z",
+      "domainOkAt": "2026-12-24T15:07:10.093Z",
       "subFailAt": "2026-12-23T20:56:00.660Z",
       "subdomains": [
         "cpanel.effectivelifeministry.org",
@@ -171,12 +171,12 @@
       "domain": {
         "expiration": "2027-09-06T13:30:20Z",
         "registrar": "Porkbun LLC",
-        "daysLeft": 256,
+        "daysLeft": 255,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.643Z",
       "subCheckedAt": "2026-07-23T10:49:01.709Z",
-      "domainOkAt": "2026-12-23T20:55:14.792Z",
+      "domainOkAt": "2026-12-24T15:07:10.091Z",
       "subFailAt": "2026-12-22T21:24:07.062Z",
       "subdomains": [
         "cpanel.gmwghana.com",
@@ -195,12 +195,12 @@
       "domain": {
         "expiration": "2027-02-08T12:25:33Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 46,
+        "daysLeft": 45,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:47.027Z",
       "subCheckedAt": "2026-07-23T10:48:47.541Z",
-      "domainOkAt": "2026-12-23T20:55:15.856Z",
+      "domainOkAt": "2026-12-24T15:07:10.001Z",
       "subFailAt": "2026-12-19T18:49:46.902Z",
       "subdomains": [
         "cpanel.opportunitytoexcel.com",
@@ -233,13 +233,13 @@
       "domain": {
         "expiration": "2027-07-07T22:20:27Z",
         "registrar": "HOSTINGER operations, UAB",
-        "daysLeft": 196,
+        "daysLeft": 195,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.636Z",
       "subCheckedAt": "2026-07-23T10:49:00.209Z",
-      "domainOkAt": "2026-12-23T20:55:15.065Z",
-      "subFailAt": "2026-12-24T07:31:14.863Z",
+      "domainOkAt": "2026-12-24T15:07:09.901Z",
+      "subFailAt": "2026-12-24T15:07:10.609Z",
       "subdomains": [
         "edu.nestechnology.com",
         "nestechnology.com",
@@ -253,12 +253,12 @@
       "domain": {
         "expiration": "2027-02-17T22:02:57Z",
         "registrar": "Realtime Register BV t/a Axidomains",
-        "daysLeft": 56,
+        "daysLeft": 55,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:47.208Z",
       "subCheckedAt": "2026-07-23T10:48:47.597Z",
-      "domainOkAt": "2026-12-23T20:55:17.135Z",
+      "domainOkAt": "2026-12-24T15:07:10.467Z",
       "subFailAt": "2026-12-13T02:02:58.025Z",
       "subdomains": [
         "amorefoundation.org.uk",
@@ -271,12 +271,12 @@
       "domain": {
         "expiration": "2027-02-07T02:00:22Z",
         "registrar": "Domain.com - Network Solutions, LLC",
-        "daysLeft": 45,
+        "daysLeft": 44,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:47.021Z",
       "subCheckedAt": "2026-07-23T10:48:47.547Z",
-      "domainOkAt": "2026-12-23T20:55:16.247Z",
+      "domainOkAt": "2026-12-24T15:07:09.871Z",
       "subFailAt": "2026-12-21T19:29:45.618Z",
       "subdomains": [
         "abskitchen.uhuruforall.com",
@@ -306,12 +306,12 @@
       "domain": {
         "expiration": "2027-05-16T10:49:39Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 143,
+        "daysLeft": 142,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.640Z",
       "subCheckedAt": "2026-07-23T10:49:01.216Z",
-      "domainOkAt": "2026-12-23T20:55:15.195Z",
+      "domainOkAt": "2026-12-24T15:07:10.008Z",
       "subFailAt": "2026-12-24T01:16:52.830Z",
       "subdomains": [
         "cpcalendars.jassmattazz.com",
@@ -340,7 +340,7 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:47.222Z",
       "subCheckedAt": "2026-07-23T10:49:00.217Z",
-      "domainOkAt": "2026-12-23T20:55:17.155Z",
+      "domainOkAt": "2026-12-24T15:07:10.496Z",
       "subFailAt": "2026-12-22T21:24:06.562Z",
       "subdomains": [
         "autodiscover.lansor.co.uk",
@@ -365,7 +365,7 @@
         "daysLeft": 1502,
         "warn": false
       },
-      "domainOkAt": "2026-12-23T20:55:06.607Z",
+      "domainOkAt": "2026-12-24T15:07:09.893Z",
       "subdomains": [
         "autodiscover.impactcapitalmfi.com",
         "cpanel.impactcapitalmfi.com",
@@ -387,10 +387,10 @@
       "domain": {
         "expiration": "2027-09-15T12:44:58Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 265,
+        "daysLeft": 264,
         "warn": false
       },
-      "domainOkAt": "2026-12-23T20:55:15.588Z",
+      "domainOkAt": "2026-12-24T15:07:09.867Z",
       "subdomains": [
         "maple.mapleleafhlogistics.com",
         "www.maple.mapleleafhlogistics.com"
