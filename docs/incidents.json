@@ -1,20 +1,5 @@
 [
   {
-    "name": "Ab's Kitchen",
-    "url": "https://abskitchen.uhuruforall.com",
-    "type": "up",
-    "at": "2026-11-11T06:35:52.778Z"
-  },
-  {
-    "name": "uhuruforall.com",
-    "url": "https://uhuruforall.com",
-    "type": "down",
-    "at": "2026-11-11T12:03:59.263Z",
-    "error": "No response within 45s",
-    "resolvedAt": "2026-11-11T12:04:48.366Z",
-    "downMs": 49103
-  },
-  {
     "name": "uhuruforall.com",
     "url": "https://uhuruforall.com",
     "type": "up",
@@ -3746,5 +3731,19 @@
     "url": "https://mapleleafhlogistics.com/",
     "type": "up",
     "at": "2026-12-09T06:53:51.702Z"
+  },
+  {
+    "name": "skinopro.com",
+    "url": "https://skinopro.com",
+    "type": "down",
+    "at": "2026-12-24T20:38:52.840Z",
+    "error": "Too many redirects"
+  },
+  {
+    "name": "opportunitytoexcel.com",
+    "url": "https://opportunitytoexcel.com",
+    "type": "down",
+    "at": "2026-12-24T20:38:52.840Z",
+    "error": "HTTP 503"
   }
 ]
