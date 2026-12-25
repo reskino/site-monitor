@@ -3,30 +3,6 @@
     "name": "uhuruforall.com",
     "url": "https://uhuruforall.com",
     "type": "up",
-    "at": "2026-11-11T12:04:48.366Z"
-  },
-  {
-    "name": "uhuruforall.com",
-    "url": "https://uhuruforall.com",
-    "type": "down",
-    "at": "2026-11-11T19:09:34.611Z",
-    "error": "No response within 45s",
-    "resolvedAt": "2026-11-11T19:11:50.776Z",
-    "downMs": 136165
-  },
-  {
-    "name": "IT Disposal",
-    "url": "https://itdisposal.lansor.co.uk",
-    "type": "down",
-    "at": "2026-11-11T19:09:34.611Z",
-    "error": "No response within 45s",
-    "resolvedAt": "2026-11-11T19:11:50.776Z",
-    "downMs": 136165
-  },
-  {
-    "name": "uhuruforall.com",
-    "url": "https://uhuruforall.com",
-    "type": "up",
     "at": "2026-11-11T19:11:50.776Z"
   },
   {
@@ -3737,7 +3713,9 @@
     "url": "https://skinopro.com",
     "type": "down",
     "at": "2026-12-24T20:38:52.840Z",
-    "error": "Too many redirects"
+    "error": "Too many redirects",
+    "resolvedAt": "2026-12-25T00:49:49.519Z",
+    "downMs": 15056679
   },
   {
     "name": "opportunitytoexcel.com",
@@ -3745,5 +3723,25 @@
     "type": "down",
     "at": "2026-12-24T20:38:52.840Z",
     "error": "HTTP 503"
+  },
+  {
+    "name": "skinopro.com",
+    "url": "https://skinopro.com",
+    "type": "up",
+    "at": "2026-12-25T00:49:49.519Z"
+  },
+  {
+    "name": "effectivelifeministry.org",
+    "url": "https://effectivelifeministry.org",
+    "type": "down",
+    "at": "2026-12-25T00:49:49.519Z",
+    "error": "HTTP 503"
+  },
+  {
+    "name": "uhuruforall.com",
+    "url": "https://uhuruforall.com",
+    "type": "down",
+    "at": "2026-12-25T00:49:49.519Z",
+    "error": "HTTP 500"
   }
 ]
