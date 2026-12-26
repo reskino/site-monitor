@@ -82,7 +82,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.638Z",
       "subCheckedAt": "2026-07-23T10:49:00.712Z",
       "domainOkAt": "2026-12-25T20:28:25.510Z",
-      "subFailAt": "2026-12-19T18:49:46.399Z",
+      "subFailAt": "2026-12-26T06:34:49.583Z",
       "subdomains": [
         "aaandsghana.com",
         "cpanel.aaandsghana.com",
@@ -105,8 +105,8 @@
       },
       "domainCheckedAt": "2026-07-23T10:48:46.634Z",
       "subCheckedAt": "2026-07-23T10:48:59.715Z",
-      "domainOkAt": "2026-12-25T14:55:13.077Z",
-      "subFailAt": "2026-12-22T21:24:07.567Z",
+      "domainOkAt": "2026-12-26T06:34:37.049Z",
+      "subFailAt": "2026-12-26T06:34:46.532Z",
       "subdomains": [
         "amzendock.com",
         "cpanel.amzendock.com",
@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-24T01:16:52.479Z",
-      "domainFailAt": "2026-12-26T00:30:22.869Z"
+      "domainFailAt": "2026-12-26T06:34:36.881Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -177,7 +177,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.643Z",
       "subCheckedAt": "2026-07-23T10:49:01.709Z",
       "domainOkAt": "2026-12-25T20:28:25.714Z",
-      "subFailAt": "2026-12-22T21:24:07.062Z",
+      "subFailAt": "2026-12-26T06:34:46.266Z",
       "subdomains": [
         "cpanel.gmwghana.com",
         "cpcalendars.gmwghana.com",
@@ -201,7 +201,7 @@
       "domainCheckedAt": "2026-07-23T10:48:47.027Z",
       "subCheckedAt": "2026-07-23T10:48:47.541Z",
       "domainOkAt": "2026-12-25T20:28:25.382Z",
-      "subFailAt": "2026-12-19T18:49:46.902Z",
+      "subFailAt": "2026-12-26T06:34:46.472Z",
       "subdomains": [
         "cpanel.opportunitytoexcel.com",
         "cpcalendars.opportunitytoexcel.com",
@@ -259,7 +259,7 @@
       "domainCheckedAt": "2026-07-23T10:48:47.208Z",
       "subCheckedAt": "2026-07-23T10:48:47.597Z",
       "domainOkAt": "2026-12-25T20:28:26.410Z",
-      "subFailAt": "2026-12-13T02:02:58.025Z",
+      "subFailAt": "2026-12-26T06:34:50.588Z",
       "subdomains": [
         "amorefoundation.org.uk",
         "www.amorefoundation.org.uk"
@@ -341,7 +341,7 @@
       "domainCheckedAt": "2026-07-23T10:48:47.222Z",
       "subCheckedAt": "2026-07-23T10:49:00.217Z",
       "domainOkAt": "2026-12-25T20:28:26.424Z",
-      "subFailAt": "2026-12-22T21:24:06.562Z",
+      "subFailAt": "2026-12-26T06:34:50.095Z",
       "subdomains": [
         "autodiscover.lansor.co.uk",
         "cpanel.lansor.co.uk",
@@ -380,7 +380,7 @@
         "www.test.impactcapitalmfi.com"
       ],
       "subOkAt": "2026-12-23T01:39:45.950Z",
-      "subFailAt": "2026-12-16T09:10:12.160Z",
+      "subFailAt": "2026-12-26T06:34:46.276Z",
       "domainFailAt": "2026-12-19T08:26:24.452Z"
     },
     "mapleleafhlogistics.com": {
