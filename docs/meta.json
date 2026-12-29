@@ -76,12 +76,12 @@
       "domain": {
         "expiration": "2027-06-14T19:54:58Z",
         "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
-        "daysLeft": 168,
+        "daysLeft": 167,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.638Z",
       "subCheckedAt": "2026-07-23T10:49:00.712Z",
-      "domainOkAt": "2026-12-28T12:14:45.751Z",
+      "domainOkAt": "2026-12-29T12:59:11.413Z",
       "subFailAt": "2026-12-26T13:43:42.487Z",
       "subdomains": [
         "aaandsghana.com",
@@ -139,18 +139,18 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-27T01:48:41.015Z",
-      "domainFailAt": "2026-12-29T04:28:00.410Z"
+      "domainFailAt": "2026-12-29T12:59:11.791Z"
     },
     "effectivelifeministry.org": {
       "domain": {
         "expiration": "2027-01-04T18:52:15.006Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 7,
+        "daysLeft": 6,
         "warn": true
       },
       "domainCheckedAt": "2026-07-23T10:48:46.795Z",
       "subCheckedAt": "2026-07-23T10:48:47.309Z",
-      "domainOkAt": "2026-12-28T12:14:53.469Z",
+      "domainOkAt": "2026-12-29T12:59:11.557Z",
       "subFailAt": "2026-12-23T20:56:00.660Z",
       "subdomains": [
         "cpanel.effectivelifeministry.org",
@@ -233,12 +233,12 @@
       "domain": {
         "expiration": "2027-07-07T22:20:27Z",
         "registrar": "HOSTINGER operations, UAB",
-        "daysLeft": 191,
+        "daysLeft": 190,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:46.636Z",
       "subCheckedAt": "2026-07-23T10:49:00.209Z",
-      "domainOkAt": "2026-12-28T12:14:45.841Z",
+      "domainOkAt": "2026-12-29T12:59:11.414Z",
       "subFailAt": "2026-12-24T20:38:52.840Z",
       "subdomains": [
         "edu.nestechnology.com",
