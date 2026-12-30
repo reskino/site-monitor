@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-30T08:43:30.863Z",
-      "domainFailAt": "2026-12-30T16:38:38.168Z"
+      "domainFailAt": "2026-12-30T22:30:27.733Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -312,7 +312,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.640Z",
       "subCheckedAt": "2026-07-23T10:49:01.216Z",
       "domainOkAt": "2026-12-30T16:38:38.169Z",
-      "subFailAt": "2026-12-30T16:39:23.171Z",
+      "subFailAt": "2026-12-30T22:30:28.138Z",
       "subdomains": [
         "cpcalendars.jassmattazz.com",
         "jassmattazz.com",
