@@ -10,7 +10,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.632Z",
       "subCheckedAt": "2026-07-23T10:48:59.216Z",
       "domainOkAt": "2026-12-31T18:16:54.889Z",
-      "subFailAt": "2026-12-28T12:14:53.514Z",
+      "subFailAt": "2026-12-31T23:46:30.219Z",
       "subdomains": [
         "aaands.skinopro.com",
         "autoconfig.skinopro.com",
@@ -139,7 +139,7 @@
         "airliv8hernetwork.com"
       ],
       "subOkAt": "2026-12-30T08:43:30.863Z",
-      "domainFailAt": "2026-12-31T18:16:54.890Z"
+      "domainFailAt": "2026-12-31T23:45:45.383Z"
     },
     "effectivelifeministry.org": {
       "domain": {
@@ -195,12 +195,12 @@
       "domain": {
         "expiration": "2027-02-08T12:25:33Z",
         "registrar": "Global Domain Group LLC",
-        "daysLeft": 39,
+        "daysLeft": 38,
         "warn": false
       },
       "domainCheckedAt": "2026-07-23T10:48:47.027Z",
       "subCheckedAt": "2026-07-23T10:48:47.541Z",
-      "domainOkAt": "2026-12-30T16:38:38.744Z",
+      "domainOkAt": "2026-12-31T23:45:45.388Z",
       "subFailAt": "2026-12-29T20:45:02.938Z",
       "subdomains": [
         "cpanel.opportunitytoexcel.com",
@@ -239,7 +239,7 @@
       "domainCheckedAt": "2026-07-23T10:48:46.636Z",
       "subCheckedAt": "2026-07-23T10:49:00.209Z",
       "domainOkAt": "2026-12-31T18:16:55.075Z",
-      "subFailAt": "2026-12-31T18:17:40.075Z",
+      "subFailAt": "2026-12-31T23:46:30.220Z",
       "subdomains": [
         "edu.nestechnology.com",
         "nestechnology.com",
@@ -277,7 +277,7 @@
       "domainCheckedAt": "2026-07-23T10:48:47.021Z",
       "subCheckedAt": "2026-07-23T10:48:47.547Z",
       "domainOkAt": "2026-12-31T18:16:55.029Z",
-      "subFailAt": "2026-12-28T12:14:57.970Z",
+      "subFailAt": "2026-12-31T23:46:30.221Z",
       "subdomains": [
         "abskitchen.uhuruforall.com",
         "abtest.uhuruforall.com",
